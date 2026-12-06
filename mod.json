@@ -1,0 +1,33 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "truevexxo.simple-macro",
+	"name": "Simple Macro",
+	"version": "v1.0.0",
+	"developer": "trueVexxo",
+	"description": "Record and replay your inputs from the pause menu.",
+	"tags": ["utility", "gameplay"],
+	"settings": {
+		"macro-name": {
+			"type": "string",
+			"name": "Macro Name",
+			"description": "File name used when saving / loading a macro.",
+			"default": "macro"
+		},
+		"block-input": {
+			"type": "bool",
+			"name": "Block Manual Input While Replaying",
+			"default": true
+		},
+		"notifications": {
+			"type": "bool",
+			"name": "Show Notifications",
+			"default": true
+		}
+	}
+}
